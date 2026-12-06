@@ -61,11 +61,11 @@ goal: "Shipping production-ready, AI-driven web applications end to end 🚀"
 
 **Frontend & Backend**
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,nodejs,express,threejs&theme=dark" />
+<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,nodejs,express,threejs,fastapi&theme=dark" />
 
 **Languages & Databases**
 
-<img src="https://skillicons.dev/icons?i=python,java,c,mongodb&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,java,c,mongodb,sklearn&theme=dark" />
 
 **DevOps & Cloud**
 
@@ -111,7 +111,7 @@ goal: "Shipping production-ready, AI-driven web applications end to end 🚀"
 | 🎬 **Cinematic Portfolio (GTA VI inspired)** | Personal portfolio rebuilt with the GTA VI promo page workflow: GSAP scroll motion, loader intro, content system | [Live Site](https://portfolio-chi-puce-56.vercel.app/) · [Code](https://github.com/SATYA-916/portfolio) |
 | 🧠 **Interview AI Platform** | Full-stack AI interview prep tool (React, Node.js, MongoDB Atlas, Gemini AI) with PDF parsing, personalized reports, and an ATS-friendly resume generator built with Puppeteer | [Code](https://github.com/SATYA-916/AI_interview_preparation) · [Demo](https://ai-interview-preparation-chi.vercel.app/) |
 | ✍️ **Real-Time Collaborative Editor** | Multi-user code editor with CRDT-based conflict resolution (Yjs + Socket.IO), containerized with multi-stage Docker builds, deployed on Render | [Code](https://github.com/SATYA-916/collab-real) · [Demo](https://collab-real-19et.vercel.app/) |
-| 🌦 **Weather History & Forecast Dashboard** | Interactive weather visualizations built with React, Vite, and the Open-Meteo API | [Code](https://github.com/SATYA-916/weather) · [Demo](https://weather-bay-mu-28.vercel.app/) |
+| 🏠 **House Price Prediction** | ML house price prediction with a RandomForest model served through FastAPI, with single prediction and bulk CSV prediction, frontend deployed on Vercel and backend deployed on Render | [Code](https://github.com/SATYA-916/House-Price-Prediction) · [Demo](https://house-price-prediction-frontend-one.vercel.app/) |
 | 📝 **Quiz Management System** | Dynamic quiz creation and real-time scoring with an admin-friendly management interface | [Code](https://github.com/SATYA-916/quiz-platform) · [Demo](https://satya-916.github.io/quiz-platform/) |
 | 🏗 **SLS Nexus (Corporate Portal)** | MERN-based corporate site with a custom Three.js WebGL engine for interactive 3D structural models and FEA stress heatmaps | [Live Site](https://slsnexus.com) |
 
